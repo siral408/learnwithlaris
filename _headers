@@ -1,2 +1,5 @@
 /NICPartners/*
   X-Robots-Tag: noindex, nofollow
+
+/WCC/*
+  X-Robots-Tag: noindex, nofollow

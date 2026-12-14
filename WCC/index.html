@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Laris Orman | WCC Technologies Group: Orange County Territory Plan</title>
+<style>
+:root{--ink:#0f1f3a;--muted:#55627a;--line:#dfe6ef;--green:#2fbf8a;--green-bg:#e6f7f0;--blue:#3d8fd8;--blue-bg:#e7f1fb;--deep:#1f9e70;--orange:#e08a2e;--card:#fff;--bg:#f7f9fc}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:16px}
+a{color:var(--blue)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.hero{background:linear-gradient(135deg,#0f1f3a,#1d3a63);color:#fff;padding:56px 0 44px}
+.hero .kicker{text-transform:uppercase;letter-spacing:.12em;font-size:13px;color:#9fe3c8;font-weight:600}
+.hero h1{font-size:38px;line-height:1.15;margin:10px 0 12px}
+.hero p{max-width:740px;color:#d6e2f2;margin:0 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:6px 12px;border-radius:999px;font-size:13px}
+nav.steps{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav.steps .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 20px}
+nav.steps a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:600;padding:6px 10px;border-radius:8px;background:var(--bg)}
+nav.steps a:hover,nav.steps a:focus{background:var(--green-bg);outline:none}
+section.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;margin:22px 0;scroll-margin-top:64px}
+section.step.g{border-top:5px solid var(--green)}
+section.step.b{border-top:5px solid var(--blue)}
+section.step.d{border-top:5px solid var(--deep)}
+.num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;margin-right:10px;font-size:15px;flex:none}
+h2{display:flex;align-items:center;font-size:24px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 18px}
+h3{font-size:17px;margin:22px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h4{margin:0 0 6px;font-size:15px}
+.card p,.card ul{margin:0;font-size:14.5px}
+.card ul{padding-left:18px}
+.card .lbl{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700;margin:10px 0 2px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:6px 0}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--bg);font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;letter-spacing:.03em}
+.t-research{background:var(--blue-bg);color:#1d5f9c}
+.t-mine{background:#efeafc;color:#5a3fb0}
+.t-hyp{background:#fff3dc;color:#94600b}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.stat{font-size:34px;font-weight:800;color:var(--deep);line-height:1}
+.stat-label{font-size:13.5px;color:var(--muted);margin-top:6px}
+/* segment bars */
+.bars{margin-top:18px}
+.bar{display:grid;grid-template-columns:110px 1fr 40px;align-items:center;gap:10px;margin:8px 0;font-size:14.5px}
+.bar .track{background:var(--bg);border-radius:6px;height:18px;overflow:hidden;border:1px solid var(--line)}
+.bar .fill{height:100%;border-radius:6px}
+.bar b{text-align:right}
+/* map */
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,1fr);gap:20px;align-items:start}
+svg.map{width:100%;height:auto;display:block}
+.m-lbl{font-size:13px;fill:#0f1f3a;font-weight:600}
+.m-note{font-size:12px;fill:#55627a}
+.m-sea{font-size:13px;fill:#5d7fa8;font-style:italic}
+.m-num{font-size:11.5px;fill:#fff;font-weight:700}
+ol.acc{list-style:none;padding:0;margin:0}
+ol.acc li{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.dot{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;color:#fff;font-weight:700;font-size:12px;flex:none}
+.seg{margin-left:auto;font-size:12px;color:var(--muted)}
+/* tiers */
+.tiers{display:flex;flex-direction:column;align-items:center;gap:8px;margin:8px 0 6px}
+.tier{color:#fff;border-radius:10px;padding:12px 16px;text-align:center}
+.tier b{display:block;font-size:17px}
+.tier span{font-size:13.5px;opacity:.92}
+.tier.t1{background:#1f9e70;width:46%}
+.tier.t2{background:#3d8fd8;width:70%}
+.tier.t3{background:#55627a;width:94%}
+/* calendar */
+.cal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;position:relative}
+.q{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+.q.hot{background:var(--green-bg);border:2px solid var(--green)}
+.q h4{margin:0;font-size:16px}
+.q .mo{font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.q p{margin:0 0 8px;font-size:14px}
+.q .mv{font-size:13.5px;font-weight:600;color:var(--deep)}
+/* gap diagram */
+.gap{margin:10px 0 4px}
+.gap .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gap .box{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.gap .box b{display:block;font-size:15px}
+.gap .box span{font-size:13.5px;color:var(--muted)}
+.gap .arrow{text-align:center;color:var(--muted);font-size:13px;margin:8px 0}
+.gap .layer{background:var(--green-bg);border:2px solid var(--green);border-radius:12px;padding:16px;text-align:center}
+.gap .layer b{font-size:16px}
+.gap .layer p{margin:6px 0 0;font-size:14px}
+.phases{counter-reset:ph;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.ph{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14px}
+.ph b{display:block;font-size:14.5px;margin-bottom:4px}
+.callout{background:var(--green-bg);border-radius:12px;padding:16px;margin-top:16px;font-size:15px}
+footer{padding:30px 0 50px;color:var(--muted);font-size:13.5px}
+footer ol{padding-left:18px}
+@media (max-width:760px){.hero h1{font-size:29px}section.step{padding:20px}.mapgrid{grid-template-columns:1fr}.cal{grid-template-columns:1fr 1fr}.gap .row3{grid-template-columns:1fr}.tier.t1{width:70%}.tier.t2{width:85%}.tier.t3{width:100%}table{font-size:13.5px}th,td{padding:8px 6px}.bar{grid-template-columns:90px 1fr 32px}}
+@media (max-width:460px){.cal{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Interview preparation · WCC Technologies Group</div>
+    <h1>Orange County territory plan</h1>
+    <p>Laris Orman. How I would build and work an Orange County territory for WCC: where the accounts are, which ones to work first, the plays, the buying calendar, my first 90 days, and one account point of view. Built from WCC's prospect list and public research.</p>
+    <div class="chips">
+      <span class="chip">Ex-Verkada · Ex-Cisco Meraki</span>
+      <span class="chip">SLED, K-12 and Commercial</span>
+      <span class="chip">Physical security + networking</span>
+      <span class="chip">408-422-1205</span>
+    </div>
+    <div class="legend">
+      <span class="tag t-research">RESEARCHED</span>
+      <span class="tag t-hyp">HYPOTHESIS</span>
+      <span class="tag t-mine">MY EXPERIENCE</span>
+    </div>
+  </div>
+</header>
+
+<nav class="steps" aria-label="Sections">
+  <div class="wrap">
+    <a href="#snapshot">1 Snapshot</a>
+    <a href="#map">2 Map</a>
+    <a href="#tiers">3 Tiers</a>
+    <a href="#plays">4 Plays</a>
+    <a href="#calendar">5 Calendar</a>
+    <a href="#ninety">6 First 90 days</a>
+    <a href="#targets">7 Targets</a>
+    <a href="#pov">8 POV: IRWD</a>
+    <a href="#why">9 Why me</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section class="step g" id="snapshot">
+  <h2><span class="num">1</span>Territory snapshot</h2>
+  <p class="sub">100 named accounts across four segments. Public-sector money moves on fixed cycles, so I'd time outreach to funding, not to the calendar quarter.</p>
+  <div class="grid">
+    <div class="card"><div class="stat">100</div><div class="stat-label">Named OC accounts on the prospect list</div></div>
+    <div class="card"><div class="stat">10</div><div class="stat-label">Tier 1 accounts with a live, sourced buying signal</div></div>
+    <div class="card"><div class="stat">2</div><div class="stat-label">Existing WCC references in OC: County of Orange, Santa Ana USD</div></div>
+    <div class="card"><div class="stat">1</div><div class="stat-label">Contract for design, install, warranty and managed services</div></div>
+  </div>
+  <div class="bars" aria-label="Accounts by segment">
+    <div class="bar"><span>Corporate</span><div class="track"><div class="fill" style="width:100%;background:#5a6bd8"></div></div><b>30</b></div>
+    <div class="bar"><span>K-12</span><div class="track"><div class="fill" style="width:83%;background:#2fbf8a"></div></div><b>25</b></div>
+    <div class="bar"><span>Cities</span><div class="track"><div class="fill" style="width:83%;background:#e08a2e"></div></div><b>25</b></div>
+    <div class="bar"><span>Water</span><div class="track"><div class="fill" style="width:67%;background:#3d8fd8"></div></div><b>20</b></div>
+  </div>
+  <table>
+    <tr><th>Segment</th><th>What they buy</th><th>How it's funded</th></tr>
+    <tr><td>K-12</td><td>Wi-Fi, switching, firewalls, filtering, cameras</td><td>E-Rate Category Two, facilities bonds</td></tr>
+    <tr><td>Cities</td><td>Public-safety networks, firewalls, cameras, fiber</td><td>General fund, state cyber grants</td></tr>
+    <tr><td>Water</td><td>OT/SCADA segmentation, firewalls, physical security</td><td>Capital budgets, federal and state grants</td></tr>
+    <tr><td>Corporate</td><td>SD-WAN, firewalls, campus Wi-Fi, building low-voltage</td><td>Capex, building projects</td></tr>
+  </table>
+</section>
+
+<section class="step b" id="map">
+  <h2><span class="num">2</span>Where the Tier 1 accounts are</h2>
+  <p class="sub">Tier 1 clusters around Irvine and central OC, within reach of WCC's Chino HQ and Torrance office. Locations are approximate.</p>
+  <div class="mapgrid">
+    <div><svg viewBox='0 0 680 579' role='img' aria-label='Map of Tier 1 accounts and WCC offices in Orange County' class='map'><rect x='20' y='20' width='640' height='539' rx='14' fill='#eef3f9' stroke='#dfe6ef'/><polygon points='20,285 204,299 255,303 285,339 351,400 417,427 483,480 542,542 572,560 572,560 20,560 20,285' fill='#d6e6f5'/><polyline points='20,285 204,299 255,303 285,339 351,400 417,427 483,480 542,542 572,560' fill='none' stroke='#9fbadb' stroke-width='1.5'/><text x='145' y='489' class='m-sea'>Pacific Ocean</text><g><rect x='418' y='290' width='14' height='14' rx='3' fill='#0f1f3a'/><text x='413' y='301' class='m-lbl' text-anchor='end'>Existing customers</text></g><g><path d='M558 53L567 69L549 69Z' fill='#0f1f3a'/><text x='571' y='67' class='m-lbl'>WCC Chino HQ</text></g><g><path d='M78 210L87 226L69 226Z' fill='#0f1f3a'/><text x='91' y='224' class='m-lbl'>WCC Torrance</text></g><g><circle cx='506' cy='371' r='11' fill='#3d8fd8' stroke='#fff' stroke-width='2'/><text x='506' y='375' class='m-num' text-anchor='middle'>1</text></g><g><circle cx='402' cy='212' r='11' fill='#e08a2e' stroke='#fff' stroke-width='2'/><text x='402' y='216' class='m-num' text-anchor='middle'>2</text></g><g><circle cx='480' cy='363' r='11' fill='#2fbf8a' stroke='#fff' stroke-width='2'/><text x='480' y='367' class='m-num' text-anchor='middle'>3</text></g><g><circle cx='578' cy='514' r='11' fill='#2fbf8a' stroke='#fff' stroke-width='2'/><text x='578' y='518' class='m-num' text-anchor='middle'>4</text></g><g><circle cx='372' cy='224' r='11' fill='#2fbf8a' stroke='#fff' stroke-width='2'/><text x='372' y='228' class='m-num' text-anchor='middle'>5</text></g><g><circle cx='447' cy='345' r='11' fill='#e08a2e' stroke='#fff' stroke-width='2'/><text x='447' y='349' class='m-num' text-anchor='middle'>6</text></g><g><circle cx='330' cy='374' r='11' fill='#e08a2e' stroke='#fff' stroke-width='2'/><text x='330' y='378' class='m-num' text-anchor='middle'>7</text></g><g><circle cx='363' cy='331' r='11' fill='#3d8fd8' stroke='#fff' stroke-width='2'/><text x='363' y='335' class='m-num' text-anchor='middle'>8</text></g><g><circle cx='381' cy='407' r='11' fill='#b0569a' stroke='#fff' stroke-width='2'/><text x='381' y='411' class='m-num' text-anchor='middle'>9</text></g><g><circle cx='437' cy='328' r='11' fill='#5a6bd8' stroke='#fff' stroke-width='2'/><text x='437' y='332' class='m-num' text-anchor='middle'>10</text></g></svg></div>
+    <div><ol class="acc"><li><span class='dot' style='background:#3d8fd8'>1</span>Irvine Ranch Water District <span class='seg'>Water</span></li><li><span class='dot' style='background:#e08a2e'>2</span>City of Anaheim (Public Utilities) <span class='seg'>City</span></li><li><span class='dot' style='background:#2fbf8a'>3</span>Irvine Unified SD <span class='seg'>K-12</span></li><li><span class='dot' style='background:#2fbf8a'>4</span>Capistrano Unified SD <span class='seg'>K-12</span></li><li><span class='dot' style='background:#2fbf8a'>5</span>Anaheim Union HSD <span class='seg'>K-12</span></li><li><span class='dot' style='background:#e08a2e'>6</span>City of Irvine <span class='seg'>City</span></li><li><span class='dot' style='background:#e08a2e'>7</span>City of Huntington Beach <span class='seg'>City</span></li><li><span class='dot' style='background:#3d8fd8'>8</span>Orange County Water District <span class='seg'>Water</span></li><li><span class='dot' style='background:#b0569a'>9</span>Hoag <span class='seg'>Healthcare</span></li><li><span class='dot' style='background:#5a6bd8'>10</span>Edwards Lifesciences <span class='seg'>Corporate</span></li></ol><p class="sub" style="margin:12px 0 0;font-size:13.5px">&#9632; Existing customers in Santa Ana: County of Orange, Santa Ana USD. &#9650; WCC offices; the Solana Beach office covers San Diego to the south.</p></div>
+  </div>
+</section>
+
+<section class="step d" id="tiers">
+  <h2><span class="num">3</span>How I'd tier the 100 accounts</h2>
+  <p class="sub">Tier = a live, sourced buying signal plus fit with what WCC delivers end to end. <span class="tag t-research">RESEARCHED</span></p>
+  <div class="tiers">
+    <div class="tier t1"><b>Tier 1 · 10 accounts</b><span>Weekly personal outreach, site walks</span></div>
+    <div class="tier t2"><b>Tier 2 · 20 accounts</b><span>Vendor co-selling, monthly touch</span></div>
+    <div class="tier t3"><b>Tier 3 · ~70 accounts</b><span>E-Rate and grant-cycle campaigns, vendor-sourced leads</span></div>
+  </div>
+  <h3>Tier 1: the signal and the way in</h3>
+  <table>
+    <tr><th>Account</th><th>Live signal</th><th>Entry wedge</th></tr>
+    <tr><td>Irvine Ranch Water District</td><td>Hiring SCADA network and cybersecurity roles; SCADA radio upgrade; Workday and SpryPoint rollout</td><td>IT/OT network assessment</td></tr>
+    <tr><td>City of Anaheim (Public Utilities)</td><td>2026 needs assessment to upgrade or replace its SCADA and outage management system</td><td>OT segmentation and fiber</td></tr>
+    <tr><td>Irvine Unified SD</td><td>FY2026 E-Rate request for Aruba network and wireless licensing</td><td>FY2027 Category Two install</td></tr>
+    <tr><td>Capistrano Unified SD</td><td>Recruited a new Chief Technology Officer in early 2026</td><td>Infrastructure baseline for the new CTO</td></tr>
+    <tr><td>Anaheim Union HSD</td><td>New superintendent; Measure K bond projects; AI initiative on the board agenda</td><td>Low-voltage and cameras on bond projects</td></tr>
+    <tr><td>City of Irvine</td><td>IT became a standalone department; network engineers still pull cable</td><td>Cabling and Great Park security</td></tr>
+    <tr><td>City of Huntington Beach</td><td>IT goals: consolidate MFA, retrofit police vehicles and mobile data</td><td>Police connectivity and cameras</td></tr>
+    <tr><td>Orange County Water District</td><td>New Director of Information Services (Sept 2025); IS reorganization</td><td>IT/OT and site security assessment</td></tr>
+    <tr><td>Hoag</td><td>Award-winning security program; new digital front door (Ask Hoag)</td><td>Clinical IoT segmentation</td></tr>
+    <tr><td>Edwards Lifesciences</td><td>~471,450 sq ft HQ expansion planned in three phases</td><td>Building low-voltage, Wi-Fi, security, AV</td></tr>
+  </table>
+</section>
+
+<section class="step g" id="plays">
+  <h2><span class="num">4</span>Four plays</h2>
+  <p class="sub">Every play opens with what a box-only reseller can't offer: a site walk before a bill of materials, then design, install and support under one contract.</p>
+  <div class="grid">
+    <div class="card"><h4>K-12: E-Rate plus bond</h4><div class="lbl">Trigger</div><p>Form 470 posted, gear end of life, bond approved</p><div class="lbl">Open with</div><p>Category Two scoping site walk before filing</p><div class="lbl">Expand into</div><p>Cameras and access on bond projects</p></div>
+    <div class="card"><h4>Water: OT segmentation</h4><div class="lbl">Trigger</div><p>SCADA upgrade, OT hiring, federal water cyber alerts</p><div class="lbl">Open with</div><p>IT/OT network assessment</p><div class="lbl">Expand into</div><p>Facility cameras, access, managed firewall</p></div>
+    <div class="card"><h4>Cities: public safety and cyber</h4><div class="lbl">Trigger</div><p>Police tech upgrades, cyber grants, firewall end of life</p><div class="lbl">Open with</div><p>Public-safety network and camera assessment</p><div class="lbl">Expand into</div><p>Fiber, civic Wi-Fi, managed security</p></div>
+    <div class="card"><h4>Corporate: campus build</h4><div class="lbl">Trigger</div><p>New building, HQ expansion, office move</p><div class="lbl">Open with</div><p>Low-voltage design review with the GC and facilities</p><div class="lbl">Expand into</div><p>Wi-Fi, AV and collaboration, SD-WAN</p></div>
+  </div>
+  <div class="callout">Lead with one cabling or physical-security project the customer needs now, then earn the network and managed-services work. <span class="tag t-mine">MY EXPERIENCE</span> It's how I grew accounts at Verkada and Cisco Meraki.</div>
+</section>
+
+<section class="step b" id="calendar">
+  <h2><span class="num">5</span>The buying calendar</h2>
+  <p class="sub">The year is won in Q1: E-Rate filings and next-year budgets get scoped then, and most OC public budgets run July 1 to June 30.</p>
+  <div class="cal">
+    <div class="q hot"><h4>Q1</h4><div class="mo">Jan to Mar</div><p>E-Rate filing season; cities and water agencies draft next year's budgets</p><div class="mv">K-12 site walks before filing; pitch OT and cyber projects</div></div>
+    <div class="q"><h4>Q2</h4><div class="mo">Apr to Jun</div><p>Boards approve E-Rate contracts; budgets adopted before June 30</p><div class="mv">Get quotes in before budgets lock</div></div>
+    <div class="q"><h4>Q3</h4><div class="mo">Jul to Sep</div><p>New fiscal and E-Rate year starts July 1; summer install window at schools</p><div class="mv">Deliver on time; expand into cameras and access</div></div>
+    <div class="q"><h4>Q4</h4><div class="mo">Oct to Dec</div><p>Next Form 470s and RFQs post (Irvine USD posted its last one in October)</p><div class="mv">Get on bidder lists; build Q1 pipeline</div></div>
+  </div>
+</section>
+
+<section class="step d" id="ninety">
+  <h2><span class="num">6</span>My first 90 days</h2>
+  <p class="sub">From learning WCC's delivery model to a quoted Tier 1 pipeline.</p>
+  <div class="grid3">
+    <div class="card"><h4>Days 1-30: learn and map</h4><ul><li>Learn services, estimating and the E-Rate/CMAS workflow from engineers and PMs</li><li>Review CRM history for all 100 accounts</li><li>Meet OC vendor reps; agree on joint account maps</li><li>Verify Tier 1 contacts; book 5 first meetings</li></ul></div>
+    <div class="card"><h4>Days 31-60: discover and walk sites</h4><ul><li>Discovery with all 10 Tier 1 accounts</li><li>Book 3 to 5 site walks</li><li>Get on K-12 and city bidder lists</li><li>Ride along on two live projects</li></ul></div>
+    <div class="card"><h4>Days 61-90: quote and expand</h4><ul><li>Turn site walks into 2 to 3 quotes</li><li>Launch Tier 2 co-selling with vendor reps</li><li>Book 5 more first meetings</li><li>Review pipeline and win themes with Dave</li></ul></div>
+  </div>
+</section>
+
+<section class="step b" id="targets">
+  <h2><span class="num">7</span>Targets, risks and asks</h2>
+  <p class="sub">Proposed starting targets; I'd set the final numbers with Dave against quota and average deal size.</p>
+  <div class="grid3">
+    <div class="card"><h4>Weekly activity</h4><ul><li>60 personal touches to Tier 1 and 2</li><li>3 first meetings</li><li>1 site walk or assessment</li><li>1 proposal or quote</li><li>2 vendor rep meetings or joint calls</li></ul></div>
+    <div class="card"><h4>First-year goals</h4><ul><li>All 10 Tier 1 accounts met within 90 days</li><li>3 to 5 site walks turned into quotes by end of Q2</li><li>Pipeline at 3x quota by end of Q2</li><li>At least 2 E-Rate projects won in FY2027</li></ul></div>
+    <div class="card"><h4>What I'd ask for</h4><ul><li>CRM history and installed base for OC</li><li>Estimator and sales engineer time for site walks</li><li>Intros to WCC's vendor reps and E-Rate consultants</li><li>References from County of Orange and Santa Ana USD</li></ul></div>
+  </div>
+  <h3>Risks and how I'd handle them</h3>
+  <table>
+    <tr><th>Risk</th><th>Mitigation</th></tr>
+    <tr><td>Missing the FY2027 E-Rate window</td><td>K-12 Tier 1 outreach in the first 30 days</td></tr>
+    <tr><td>Long public procurement cycles</td><td>CMAS and OMNIA cooperative contracts; balance with corporate deals</td></tr>
+    <tr><td>Poor contact data</td><td>Verify every Tier 1 contact before outreach; log in CRM</td></tr>
+    <tr><td>Ramp time on WCC's delivery model</td><td>Shadow PMs and estimators on live jobs in month one</td></tr>
+  </table>
+</section>
+
+<section class="step g" id="pov">
+  <h2><span class="num">8</span>Point of view: Irvine Ranch Water District</h2>
+  <p class="sub">IRWD has bought the software for its modernization. What no contract covers is the network those systems and its SCADA share. <span class="tag t-hyp">HYPOTHESIS</span></p>
+  <div class="gap" aria-label="Diagram: three funded programs above, the uncovered network layer below">
+    <div class="row3">
+      <div class="box"><b>Workday ERP</b><span>$5.45M, 10-year subscription, approved Oct 2025</span></div>
+      <div class="box"><b>SpryPoint CIS</b><span>$11.37M, runs alongside the old system during rollout</span></div>
+      <div class="box"><b>SCADA hardening</b><span>Radio towers upgrade; hiring OT network and cyber roles</span></div>
+    </div>
+    <div class="arrow">all three depend on</div>
+    <div class="layer"><b>The network layer no current contract owns</b><p>IT/OT boundary · edges the cloud systems rely on · physical security at treatment and pump sites</p></div>
+  </div>
+  <div class="phases">
+    <div class="ph"><b>Phase 0 · Site walk</b>IT/OT network assessment aligned to CISA/EPA water guidance; short findings brief</div>
+    <div class="ph"><b>Phase 1 · Boundary and edge</b>Segmentation and next-gen firewalls; resilient edges for Workday and SpryPoint</div>
+    <div class="ph"><b>Phase 2 · Facility security</b>Cameras, access control and intrusion detection across sites</div>
+    <div class="ph"><b>Phase 3 · Managed services</b>Monitoring and support so a lean team doesn't carry it alone</div>
+  </div>
+  <div class="callout"><b>Why now:</b> a multi-year cutover is when network and security gaps show up, and CISA saw malicious activity against more than 100 internet-exposed water systems in July 2026. <b>Lever:</b> risk to service, the $23.5M program and compliance. <span class="tag t-research">RESEARCHED</span></div>
+</section>
+
+<section class="step b" id="why">
+  <h2><span class="num">9</span>Why me, and how I'd work WCC's vendors</h2>
+  <p class="sub">I've sold WCC's core lines from the vendor side, and I know how vendor reps choose which integrator to bring into a deal. <span class="tag t-mine">MY EXPERIENCE</span></p>
+  <div class="grid">
+    <div class="card"><div class="stat">178%</div><div class="stat-label">Verkada, Mid-Market AE: FY20-21 attainment on a $1.4M quota; Channel Award three quarters in a row</div></div>
+    <div class="card"><div class="stat">2x</div><div class="stat-label">Promoted at Cisco Meraki (SMB to Major Accounts, IoT and Edge); President's Club 2022</div></div>
+    <div class="card"><div class="stat">240%</div><div class="stat-label">K-12 market entry at 3DPrinterOS on a $1.6M ARR quota</div></div>
+    <div class="card"><div class="stat">140%</div><div class="stat-label">Of fiscal goal running global channel at Solink (Sensormatic, Comcast, Telaid)</div></div>
+  </div>
+  <table>
+    <tr><th>WCC vendor</th><th>How I'd work it in OC</th><th>My connection</th></tr>
+    <tr><td>Cisco / Meraki</td><td>Joint account plans with SLED and commercial AMs; deal registration first</td><td>3.5 years at Cisco covering SLED and Commercial</td></tr>
+    <tr><td>Verkada, Avigilon, Axis, Brivo</td><td>Lead-with-security wedge; vendor-funded demos and pilots</td><td>Sold Verkada direct for 16 months, SLED and Commercial</td></tr>
+    <tr><td>Palo Alto Networks, Fortinet</td><td>Firewall end-of-life lists and competitive displacements</td><td>Displaced Fortinet in a $980K Meraki full-stack deal at a biotech</td></tr>
+    <tr><td>HPE Aruba</td><td>Install, cabling and managed support on K-12 E-Rate projects</td><td>Partner co-selling experience from Cisco and Solink</td></tr>
+  </table>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>Prepared by Laris Orman for an interview with WCC Technologies Group, December 2026. Account facts come from public sources checked on Dec 13, 2026; items marked HYPOTHESIS are my read and need discovery to confirm.</p>
+  <ol>
+    <li><a href="https://wcctechgroup.com/">WCC Technologies Group</a></li>
+    <li><a href="https://www.irwd.com/images/pdf/about-us/committee-meetings/financial-and-personnel/2025/10-07-25_FP_Comm_Package.pdf">IRWD Finance and Personnel Committee package, Oct 2025</a></li>
+    <li><a href="https://www.civiltec.com/irwd-scada/">Civiltec: IRWD SCADA radio towers project</a></li>
+    <li><a href="https://www.automation.com/article/securing-america-s-water-systems-from-malicious-cyber-activity">Automation.com: securing water systems from malicious cyber activity</a></li>
+    <li><a href="https://samsearch.co/gov-explore/sled/advanced-distribution-management-system-needs-assessment/271592">Anaheim Public Utilities SCADA/OMS needs assessment</a></li>
+    <li><a href="https://www.nationgraph.com/rfps/rfp-c459d1ff-e-rate-network-and-wireless-management-l">Irvine USD E-Rate network and wireless licensing RFQ</a></li>
+    <li><a href="https://www.edjoin.org/Home/JobPosting/2180387">Capistrano USD Chief Technology Officer posting</a></li>
+    <li><a href="https://www.ocbj.com/news/weekly-news/edwards-expansion-proceeds-amid-sales-chatter/">OCBJ: Edwards expansion</a></li>
+    <li><a href="https://www.ocwd.com/frank-hernandez-director-of-information-services/">OCWD: Director of Information Services</a></li>
+  </ol>
+</footer>
+</body>
+</html>
