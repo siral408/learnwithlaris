@@ -63,6 +63,15 @@ details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin
 summary{cursor:pointer;font-weight:600}
 details p{margin:8px 0 0;font-size:14.5px}
 .callout{background:var(--green-bg);border-radius:12px;padding:16px;margin-top:14px}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin-top:18px}
+.phase-card{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff;display:flex;flex-direction:column}
+.phase-card h4{margin:12px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.phase-card ul{margin:0;padding-left:18px;font-size:14.5px}.phase-card p{margin:0;font-size:14.5px}
+.ph-top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--green);padding-bottom:8px}
+.ph-days{font-weight:800;font-size:18px}.ph-name{color:var(--deep);font-weight:700}
+.ph-goal{margin-top:auto;padding-top:14px}.ph-goal b{color:var(--deep)}
+.ph-goal{background:var(--green-bg);border-radius:10px;padding:10px 12px;margin-top:14px;font-size:14.5px}
+.funnel div{background:linear-gradient(90deg,#2fbf8a,#3d8fd8);color:#fff;border-radius:8px;padding:8px 12px;margin:6px 0;font-size:14.5px;min-width:160px}
 footer{padding:36px 0 50px;color:var(--muted);font-size:14px}
 footer ol{padding-left:18px}
 @media (max-width:640px){.hero h1{font-size:29px}section.step{padding:20px}.pov dl{grid-template-columns:1fr}.pov dt{margin-top:6px}table{font-size:13.5px}th,td{padding:8px 6px}}
@@ -179,39 +188,76 @@ footer ol{padding-left:18px}
 
 <section class="step d" id="s8">
   <h2><span class="num">8</span>30-60-90</h2>
+  <p class="sub">Goal: a qualified, forecastable NorCal managed services pipeline by day 90.</p>
+
   <h3>How I'd tier the territory</h3>
   <table>
-    <tr><td><b>Tier 1</b></td><td>Passed a 2024 bond with security in scope, multi-site, no managed contract</td></tr>
-    <tr><td><b>Tier 2</b></td><td>Camera or access refresh coming, Verkada or Cisco relationship to borrow</td></tr>
-    <tr><td><b>Tier 3</b></td><td>NIC's installed base with no SLA: fastest expansion</td></tr>
+    <tr><th>Tier</th><th>Rule</th><th>Play</th></tr>
+    <tr><td><b>1</b></td><td>Passed a 2024 bond with security in scope, multi-site, no managed contract</td><td>Exec meeting, site walk, health check</td></tr>
+    <tr><td><b>2</b></td><td>Camera or access refresh coming, Verkada or Cisco rep relationship</td><td>Co-sell with the vendor rep, attach SLA to the install</td></tr>
+    <tr><td><b>3</b></td><td>NIC installed base with no SLA</td><td>Fastest win: add managed services to what's there</td></tr>
   </table>
-  <h3>The plan</h3>
-  <div class="grid">
-    <div class="card"><h4>Days 1–30: Learn + map</h4><ul>
-      <li>Learn NIC's SLAs and pricing</li>
-      <li>Shadow site walks</li>
-      <li>Tier every NorCal district</li>
-      <li>Meet Verkada + Cisco reps</li>
-    </ul><p style="margin-top:8px"><b>Goal:</b> 20 target accounts</p></div>
-    <div class="card"><h4>Days 31–60: Meet</h4><ul>
-      <li>Outbound to IT directors</li>
-      <li>Upsell SLAs to NIC's base</li>
-      <li>CETPA + CASBO events</li>
-    </ul><p style="margin-top:8px"><b>Goal:</b> 15 meetings, 5 health checks</p></div>
-    <div class="card"><h4>Days 61–90: Propose</h4><ul>
-      <li>Present health check findings</li>
-      <li>Price SLAs with CSS manager</li>
-      <li>Match board calendars</li>
-    </ul><p style="margin-top:8px"><b>Goal:</b> 3 proposals, 1 in negotiation</p></div>
+
+  <div class="phases">
+    <div class="phase-card">
+      <div class="ph-top"><span class="ph-days">Days 1–30</span><span class="ph-name">Learn + map</span></div>
+      <h4>Actions</h4>
+      <ul>
+        <li>Master NIC's SLA tiers, pricing and margin rules</li>
+        <li>Shadow 3 site walks and 1 support escalation with CSS</li>
+        <li>Pull NIC's NorCal installed base: who has no SLA?</li>
+        <li>Map every NorCal district: size, bond status, incumbent, buying vehicle</li>
+        <li>Meet the Verkada and Cisco NorCal SLED reps</li>
+      </ul>
+      <h4>Who I meet</h4><p>CSS manager, engineers, existing account owners, vendor reps</p>
+      <h4>Deliverable</h4><p>Tiered account list + territory plan reviewed with my manager</p>
+      <div class="ph-goal"><b>Win:</b> 20 Tier 1–3 accounts agreed · first 3 meetings booked</div>
+    </div>
+    <div class="phase-card">
+      <div class="ph-top"><span class="ph-days">Days 31–60</span><span class="ph-name">Meet + qualify</span></div>
+      <h4>Actions</h4>
+      <ul>
+        <li>Outbound to Tier 1–2 IT directors: call, email, LinkedIn, vendor intros</li>
+        <li>Run first calls and offer the free security health check</li>
+        <li>Work 2 Tier 3 expansions with existing account owners</li>
+        <li>Show up at CETPA, CASBO and county office of education IT meetings</li>
+        <li>Start a 3-month communications plan per active account</li>
+      </ul>
+      <h4>Who I meet</h4><p>IT directors, business officials, principals</p>
+      <h4>Deliverable</h4><p>Health check template + first findings</p>
+      <div class="ph-goal"><b>Win:</b> 15 first meetings · 5 health checks scheduled</div>
+    </div>
+    <div class="phase-card">
+      <div class="ph-top"><span class="ph-days">Days 61–90</span><span class="ph-name">Prove + propose</span></div>
+      <h4>Actions</h4>
+      <ul>
+        <li>Present health check findings to IT and business services together</li>
+        <li>Price SLAs with the CSS manager: scope, response time, term</li>
+        <li>Map each deal to its buying vehicle and board meeting date</li>
+        <li>Bring the superintendent in on Tier 1 deals</li>
+        <li>Forecast weekly with commit and best case</li>
+      </ul>
+      <h4>Who I meet</h4><p>Superintendents, CBOs, board-facing staff</p>
+      <h4>Deliverable</h4><p>3 managed services proposals in the CRM</p>
+      <div class="ph-goal"><b>Win:</b> 3 proposals out · 1 in negotiation · forecast my manager trusts</div>
+    </div>
   </div>
+
   <h3>Funnel by day 90</h3>
-  <div class="grid">
-    <div class="card"><div class="stat">20</div><div class="stat-label">target accounts</div></div>
-    <div class="card"><div class="stat">15</div><div class="stat-label">first meetings</div></div>
-    <div class="card"><div class="stat">5</div><div class="stat-label">health checks</div></div>
-    <div class="card"><div class="stat">3</div><div class="stat-label">proposals, 1 in negotiation</div></div>
+  <div class="funnel">
+    <div style="width:100%"><b>20</b> target accounts</div>
+    <div style="width:80%"><b>15</b> first meetings</div>
+    <div style="width:55%"><b>5</b> health checks</div>
+    <div style="width:40%"><b>3</b> proposals</div>
+    <div style="width:28%"><b>1</b> in negotiation</div>
   </div>
-  <p style="margin-top:12px;font-size:14px;color:var(--muted)">Targets are my planning assumptions <span class="tag t-hyp">ILLUSTRATIVE</span>, to be reset with NIC's real conversion rates.</p>
+  <p style="font-size:14px;color:var(--muted)">Planning assumptions <span class="tag t-hyp">ILLUSTRATIVE</span>, reset with NIC's real conversion rates in month one.</p>
+
+  <div class="grid" style="margin-top:14px">
+    <div class="card"><h4>Weekly rhythm</h4><ul><li>Mon: pipeline review + plan</li><li>Tue–Thu: in the field, on campuses</li><li>Fri: CRM, forecast, vendor rep syncs</li></ul></div>
+    <div class="card"><h4>Risks I'll manage</h4><ul><li>Long K-12 cycles: work board calendars early</li><li>Summer install crunch: sell in spring</li><li>Single-threaded deals: always add the CBO</li></ul></div>
+    <div class="card"><h4>What I need from NIC</h4><ul><li>SLA pricing guide + margin rules</li><li>Access to the installed base</li><li>An engineer for health checks</li></ul></div>
+  </div>
 </section>
 
 <section class="step d" id="s9">
