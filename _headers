@@ -3,3 +3,6 @@
 
 /WCC/*
   X-Robots-Tag: noindex, nofollow
+
+/GONG/*
+  X-Robots-Tag: noindex, nofollow
